@@ -44,7 +44,7 @@ def get_flight_real_gate(iata_flight, target_date_str, dest_icao, eta_dt_utc=Non
   """依指定日期與 ETA 時間查詢真實停機位"""
   try:
     if dest_icao == "VHHH":
-      url = f"https://hongkongairport.com{target_date_str}&lang=en&cargo=false&arrival=true"
+      url = f"https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date={target_date_str}&lang=en&cargo=false&arrival=true"
       res = requests.get(url, timeout=10)
       if res.status_code == 200:
         for day in res.json():
