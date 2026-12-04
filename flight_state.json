@@ -1,7 +1,6 @@
 {
-  "plan_id": "1796284125",
-  "callsign": "EVA851",
-  "atot_ts": 1796287200,
-  "gate_sent": true,
-  "atot_str": "0840Z"
+  "plan_id": "1796367762",
+  "callsign": "EVA852",
+  "atot_ts": null,
+  "gate_sent": false
 }
